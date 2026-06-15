@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #FBFBFA; }
+  @keyframes cw-pulse { 0%,100% { opacity: 0.35; transform: scale(1); } 50% { opacity: 1; transform: scale(1.25); } }
+</style>
+</helmet>
+
+<div style="font-family:'Hanken Grotesk',system-ui,sans-serif;color:#0F1512;background:#FBFBFA;-webkit-font-smoothing:antialiased">
+
+  <!-- NAV -->
+  <div style="max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:22px 40px;border-bottom:1px solid #EEF1EF">
+    <div style="display:flex;align-items:center;gap:10px">
+      <span style="width:30px;height:30px;border-radius:8px;background:#369856;display:flex;align-items:center;justify-content:center"><span style="width:11px;height:11px;background:#fff;transform:rotate(45deg);border-radius:2px"></span></span>
+      <span style="font-size:20px;font-weight:700;letter-spacing:-0.02em">Cashwise</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.1em;color:#9AA39D;border:1px solid #E4E7E5;border-radius:5px;padding:3px 6px;margin-left:4px">INC.</span>
+    </div>
+    <div style="display:flex;align-items:center;gap:30px;font-size:14.5px;font-weight:500;color:#3D4642">
+      <a href="#products" style="text-decoration:none;color:inherit">Products</a>
+      <a href="#governance" style="text-decoration:none;color:inherit">Governance</a>
+      <a href="#" style="text-decoration:none;color:inherit">Company</a>
+    </div>
+    <div style="display:flex;align-items:center;gap:14px">
+      <a href="#" style="text-decoration:none;font-size:14.5px;font-weight:600;color:#0F1512">Investor relations</a>
+      <a href="#" style="text-decoration:none;background:#369856;color:#fff;font-weight:600;font-size:14.5px;padding:10px 18px;border-radius:9px">Contact</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <div style="max-width:1280px;margin:0 auto;padding:80px 40px 72px;display:grid;grid-template-columns:1.08fr 0.92fr;gap:64px;align-items:center">
+    <div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:#369856;margin-bottom:24px;display:flex;align-items:center;gap:10px"><span style="width:6px;height:6px;border-radius:50%;background:#369856"></span>Financial holding company</div>
+      <h1 style="margin:0 0 24px;font-size:64px;line-height:1.02;letter-spacing:-0.03em;font-weight:700">The infrastructure<br>moving money across<br><span style="color:#369856">borders.</span></h1>
+      <p style="margin:0 0 36px;font-size:19px;line-height:1.55;color:#4A534E;max-width:48ch">Cashwise Inc. operates three regulated businesses in payments, expense management and microfinance — across Nigeria, the United States, Canada and the United Kingdom.</p>
+      <div style="display:flex;gap:12px;align-items:center">
+        <a href="#" style="text-decoration:none;background:#369856;color:#fff;font-weight:600;font-size:15.5px;padding:15px 26px;border-radius:10px;box-shadow:0 10px 20px -10px rgba(54,152,86,0.6)">Investor relations</a>
+        <a href="#products" style="text-decoration:none;background:#fff;color:#0F1512;font-weight:600;font-size:15.5px;padding:14px 24px;border-radius:10px;border:1px solid #DADEDB">Explore our products</a>
+      </div>
+      <div style="margin-top:38px;padding-top:26px;border-top:1px solid #EEF1EF;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.04em;color:#7C857F">REGULATED IN&nbsp;&nbsp;NG · US · CA · UK</div>
+    </div>
+    <div style="align-self:stretch;border-radius:18px;background:repeating-linear-gradient(135deg,#F3F6F4 0 14px,#EDF2EF 14px 28px);border:1px dashed #C8D2CB;position:relative;min-height:460px;display:flex;align-items:center;justify-content:center">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#8B948E;text-align:center;letter-spacing:0.04em">[ WORLD MAP — CROSS-BORDER<br>FLOW · NG · US · CA · UK ]</span>
+      <span style="position:absolute;left:22%;top:40%;width:12px;height:12px;border-radius:50%;background:#369856;animation:cw-pulse 2.4s ease-in-out infinite"></span>
+      <span style="position:absolute;left:70%;top:30%;width:12px;height:12px;border-radius:50%;background:#369856;animation:cw-pulse 2.4s ease-in-out infinite 0.6s"></span>
+      <span style="position:absolute;left:58%;top:66%;width:12px;height:12px;border-radius:50%;background:#369856;animation:cw-pulse 2.4s ease-in-out infinite 1.2s"></span>
+      <span style="position:absolute;left:38%;top:24%;width:12px;height:12px;border-radius:50%;background:#369856;animation:cw-pulse 2.4s ease-in-out infinite 1.8s"></span>
+    </div>
+  </div>
+
+  <!-- PRODUCTS -->
+  <div id="products" style="max-width:1280px;margin:0 auto;padding:96px 40px 80px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:48px;gap:40px">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:#369856;margin-bottom:14px">/ Our businesses</div>
+        <h2 style="margin:0;font-size:44px;font-weight:700;letter-spacing:-0.02em;line-height:1.08">One holding company,<br>three regulated businesses.</h2>
+      </div>
+      <p style="margin:0;max-width:36ch;font-size:15px;line-height:1.6;color:#6A736E">Each operating company holds its own licences, products and teams — unified under Cashwise Inc.'s capital and governance.</p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px">
+
+      <div style="border:1px solid #E4E7E5;border-radius:18px;overflow:hidden;background:#fff;transition:transform 0.18s ease,box-shadow 0.18s ease" style-hover="transform:translateY(-4px);box-shadow:0 24px 44px -26px rgba(15,21,18,0.28)">
+        <div style="height:128px;background:repeating-linear-gradient(135deg,#EFF6F1 0 12px,#E6F1EA 12px 24px);border-bottom:1px solid #E4E7E5;display:flex;align-items:center;justify-content:center;position:relative"><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#5E9A77;letter-spacing:0.05em">[ PRODUCT UI ]</span><span style="position:absolute;top:14px;left:16px;width:10px;height:10px;border-radius:3px;background:#369856"></span></div>
+        <div style="padding:28px 26px 30px">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.06em;text-transform:uppercase;color:#9AA39D;margin-bottom:12px">Cross-border payments</div>
+          <h3 style="margin:0 0 8px;font-size:24px;font-weight:700;letter-spacing:-0.01em">Cashwise Finance</h3>
+          <p style="margin:0 0 20px;font-size:14.5px;line-height:1.58;color:#5A645E">The cross-border payment platform — send and receive across four markets, settled in minutes and priced transparently.</p>
+          <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:24px">
+            <div style="display:flex;align-items:center;gap:9px;font-size:14px;color:#3D4642"><span style="color:#369856;font-weight:700">✓</span>Multi-currency accounts</div>
+            <div style="display:flex;align-items:center;gap:9px;font-size:14px;color:#3D4642"><span style="color:#369856;font-weight:700">✓</span>Local payouts in NG · US · CA · UK</div>
+            <div style="display:flex;align-items:center;gap:9px;font-size:14px;color:#3D4642"><span style="color:#369856;font-weight:700">✓</span>Transparent FX &amp; fees</div>
+          </div>
+          <a href="#" style="text-decoration:none;font-size:14.5px;font-weight:600;color:#369856">Learn more →</a>
+        </div>
+      </div>
+
+      <div style="border:1px solid #E4E7E5;border-radius:18px;overflow:hidden;background:#fff;transition:transform 0.18s ease,box-shadow 0.18s ease" style-hover="transform:translateY(-4px);box-shadow:0 24px 44px -26px rgba(15,21,18,0.28)">
+        <div style="height:128px;background:repeating-linear-gradient(135deg,#EFF6F1 0 12px,#E6F1EA 12px 24px);border-bottom:1px solid #E4E7E5;display:flex;align-items:center;justify-content:center;position:relative"><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#5E9A77;letter-spacing:0.05em">[ PRODUCT UI ]</span><span style="position:absolute;top:14px;left:16px;width:10px;height:10px;border-radius:3px;background:#1F7A45"></span></div>
+        <div style="padding:28px 26px 30px">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.06em;text-transform:uppercase;color:#9AA39D;margin-bottom:12px">Business spend</div>
+          <h3 style="margin:0 0 8px;font-size:24px;font-weight:700;letter-spacing:-0.01em">Orbit <span style="font-weight:500;color:#9AA39D;font-size:16px">by Cashwise</span></h3>
+          <p style="margin:0 0 20px;font-size:14.5px;line-height:1.58;color:#5A645E">Helps businesses organise card expenditure — issue cards, set limits and reconcile spend in one place.</p>
+          <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:24px">
+            <div style="display:flex;align-items:center;gap:9px;font-size:14px;color:#3D4642"><span style="color:#369856;font-weight:700">✓</span>Issue corporate cards</div>
+            <div style="display:flex;align-items:center;gap:9px;font-size:14px;color:#3D4642"><span style="color:#369856;font-weight:700">✓</span>Real-time spend controls</div>
+            <div style="display:flex;align-items:center;gap:9px;font-size:14px;color:#3D4642"><span style="color:#369856;font-weight:700">✓</span>Automated reconciliation</div>
+          </div>
+          <a href="#" style="text-decoration:none;font-size:14.5px;font-weight:600;color:#369856">Learn more →</a>
+        </div>
+      </div>
+
+      <div style="border:1px solid #E4E7E5;border-radius:18px;overflow:hidden;background:#fff;transition:transform 0.18s ease,box-shadow 0.18s ease" style-hover="transform:translateY(-4px);box-shadow:0 24px 44px -26px rgba(15,21,18,0.28)">
+        <div style="height:128px;background:repeating-linear-gradient(135deg,#EFF6F1 0 12px,#E6F1EA 12px 24px);border-bottom:1px solid #E4E7E5;display:flex;align-items:center;justify-content:center;position:relative"><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#5E9A77;letter-spacing:0.05em">[ PRODUCT UI ]</span><span style="position:absolute;top:14px;left:16px;width:10px;height:10px;border-radius:3px;background:#155E34"></span></div>
+        <div style="padding:28px 26px 30px">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.06em;text-transform:uppercase;color:#9AA39D;margin-bottom:12px">Microfinance bank</div>
+          <h3 style="margin:0 0 8px;font-size:24px;font-weight:700;letter-spacing:-0.01em">Cashwise MFB</h3>
+          <p style="margin:0 0 20px;font-size:14.5px;line-height:1.58;color:#5A645E">A licensed microfinance bank providing micro-loans and everyday banking to SMEs and small businesses.</p>
+          <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:24px">
+            <div style="display:flex;align-items:center;gap:9px;font-size:14px;color:#3D4642"><span style="color:#369856;font-weight:700">✓</span>Micro-loans for SMEs</div>
+            <div style="display:flex;align-items:center;gap:9px;font-size:14px;color:#3D4642"><span style="color:#369856;font-weight:700">✓</span>Business deposit accounts</div>
+            <div style="display:flex;align-items:center;gap:9px;font-size:14px;color:#3D4642"><span style="color:#369856;font-weight:700">✓</span>Licensed &amp; deposit-insured</div>
+          </div>
+          <a href="#" style="text-decoration:none;font-size:14.5px;font-weight:600;color:#369856">Learn more →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- GOVERNANCE -->
+  <div id="governance" style="max-width:1280px;margin:0 auto;padding:0 40px 80px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:40px;gap:40px">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:#369856;margin-bottom:14px">/ Governance &amp; trust</div>
+        <h2 style="margin:0;font-size:38px;font-weight:700;letter-spacing:-0.02em;line-height:1.1">Built to be regulated.</h2>
+      </div>
+      <a href="#" style="text-decoration:none;font-size:14.5px;font-weight:600;color:#0F1512;border:1px solid #DADEDB;padding:12px 20px;border-radius:9px">Governance overview</a>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px">
+      <div style="border:1px solid #E4E7E5;border-radius:18px;padding:32px 28px;background:#fff">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;color:#369856;margin-bottom:20px">01</div>
+        <h3 style="margin:0 0 10px;font-size:20px;font-weight:700;letter-spacing:-0.01em">Licensed entities</h3>
+        <p style="margin:0;font-size:14.5px;line-height:1.6;color:#5A645E">Each operating company holds the relevant payment, EMI and microfinance licences in its market.</p>
+      </div>
+      <div style="border:1px solid #E4E7E5;border-radius:18px;padding:32px 28px;background:#fff">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;color:#369856;margin-bottom:20px">02</div>
+        <h3 style="margin:0 0 10px;font-size:20px;font-weight:700;letter-spacing:-0.01em">Funds safeguarded</h3>
+        <p style="margin:0;font-size:14.5px;line-height:1.6;color:#5A645E">Customer funds are held with regulated partner banks, segregated from operating capital.</p>
+      </div>
+      <div style="border:1px solid #E4E7E5;border-radius:18px;padding:32px 28px;background:#fff">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;color:#369856;margin-bottom:20px">03</div>
+        <h3 style="margin:0 0 10px;font-size:20px;font-weight:700;letter-spacing:-0.01em">Security &amp; compliance</h3>
+        <p style="margin:0;font-size:14.5px;line-height:1.6;color:#5A645E">SOC 2-aligned controls, KYC/AML screening and continuous transaction monitoring across the group.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- INVESTOR CTA -->
+  <div style="max-width:1280px;margin:0 auto;padding:0 40px 80px">
+    <div style="border-radius:24px;overflow:hidden;background:linear-gradient(135deg,#369856 0%,#1F7A45 58%,#155E34 100%);padding:68px 60px;position:relative">
+      <div style="position:absolute;inset:0;background:radial-gradient(800px 380px at 85% 10%,rgba(255,255,255,0.14),transparent 60%);pointer-events:none"></div>
+      <div style="position:relative;display:grid;grid-template-columns:1.3fr 1fr;gap:44px;align-items:center">
+        <div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(255,255,255,0.78);margin-bottom:18px">For investors &amp; partners</div>
+          <h2 style="margin:0 0 16px;font-size:40px;font-weight:700;letter-spacing:-0.02em;line-height:1.08;color:#fff">Backing the rails for the next decade of cross-border money.</h2>
+          <p style="margin:0;font-size:16.5px;line-height:1.6;color:rgba(255,255,255,0.86);max-width:46ch">Explore Cashwise Inc.'s structure, regulatory posture and growth across four markets.</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start">
+          <a href="#" style="text-decoration:none;background:#fff;color:#0F4D29;font-weight:700;font-size:15.5px;padding:16px 28px;border-radius:12px;width:100%;box-sizing:border-box;text-align:center">Investor relations</a>
+          <a href="#" style="text-decoration:none;background:rgba(255,255,255,0.12);color:#fff;font-weight:600;font-size:15.5px;padding:15px 28px;border-radius:12px;border:1px solid rgba(255,255,255,0.32);width:100%;box-sizing:border-box;text-align:center">Download fact sheet (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div style="background:#0F1512;color:#fff">
+    <div style="max-width:1280px;margin:0 auto;padding:64px 40px 40px">
+      <div style="display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,0.1)">
+        <div>
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:18px">
+            <span style="width:30px;height:30px;border-radius:8px;background:#369856;display:flex;align-items:center;justify-content:center"><span style="width:11px;height:11px;background:#fff;transform:rotate(45deg);border-radius:2px"></span></span>
+            <span style="font-size:20px;font-weight:700;letter-spacing:-0.02em">Cashwise</span>
+          </div>
+          <p style="margin:0;font-size:13.5px;line-height:1.6;color:#9AA59E;max-width:34ch">A financial holding company building cross-border payment infrastructure across Nigeria, the US, Canada and the UK.</p>
+        </div>
+        <div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#6E7B73;margin-bottom:18px">Products</div>
+          <div style="display:flex;flex-direction:column;gap:12px;font-size:14px;color:#C9D2CC">
+            <a href="#" style="text-decoration:none;color:inherit">Cashwise Finance</a>
+            <a href="#" style="text-decoration:none;color:inherit">Orbit by Cashwise</a>
+            <a href="#" style="text-decoration:none;color:inherit">Cashwise MFB</a>
+          </div>
+        </div>
+        <div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#6E7B73;margin-bottom:18px">Investors</div>
+          <div style="display:flex;flex-direction:column;gap:12px;font-size:14px;color:#C9D2CC">
+            <a href="#" style="text-decoration:none;color:inherit">Investor relations</a>
+            <a href="#" style="text-decoration:none;color:inherit">Governance</a>
+            <a href="#" style="text-decoration:none;color:inherit">Newsroom</a>
+          </div>
+        </div>
+        <div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#6E7B73;margin-bottom:18px">Company</div>
+          <div style="display:flex;flex-direction:column;gap:12px;font-size:14px;color:#C9D2CC">
+            <a href="#" style="text-decoration:none;color:inherit">About</a>
+            <a href="#" style="text-decoration:none;color:inherit">Careers</a>
+            <a href="#" style="text-decoration:none;color:inherit">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;padding-top:26px;gap:20px;flex-wrap:wrap">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#6E7B73">© {{ year }} Cashwise Inc. — All rights reserved.</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#5A655D;max-width:60ch;text-align:right">Cashwise Inc. is a holding company; regulated services are provided by its licensed operating subsidiaries. *Figures shown are illustrative.</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { corridor: 0 };
+  renderVals() {
+    const corridors = [
+      { pair: 'NGN → USD', route: 'Lagos → New York', speed: 'Minutes', fee: 'from 0.9%' },
+      { pair: 'NGN → GBP', route: 'Lagos → London', speed: 'Minutes', fee: 'from 0.9%' },
+      { pair: 'NGN → CAD', route: 'Abuja → Toronto', speed: 'Minutes', fee: 'from 1.1%' },
+      { pair: 'USD → NGN', route: 'New York → Lagos', speed: 'Same day', fee: 'from 0.8%' },
+      { pair: 'GBP → NGN', route: 'London → Lagos', speed: 'Same day', fee: 'from 0.8%' },
+      { pair: 'CAD → NGN', route: 'Toronto → Lagos', speed: 'Same day', fee: 'from 1.0%' },
+    ];
+    const rows = corridors.map((c, i) => ({
+      ...c,
+      selected: i === this.state.corridor,
+      rowStyle: {
+        display: 'grid', gridTemplateColumns: '1fr 1.3fr 0.8fr', alignItems: 'center',
+        padding: '15px 20px', cursor: 'pointer', borderBottom: '1px solid #F0F2F1',
+        background: i === this.state.corridor ? '#EFF6F1' : '#fff',
+        boxShadow: i === this.state.corridor ? 'inset 3px 0 0 #369856' : 'inset 3px 0 0 transparent',
+        transition: 'background 0.15s ease',
+      },
+      pairColor: i === this.state.corridor ? '#0F4D29' : '#0F1512',
+      onSelect: () => this.setState({ corridor: i }),
+    }));
+    return {
+      year: new Date().getFullYear(),
+      rows,
+      active: corridors[this.state.corridor],
+    };
+  }
+}
+</script>
+</body>
+</html>
